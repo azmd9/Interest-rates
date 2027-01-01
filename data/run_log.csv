@@ -827,3 +827,7 @@ run_timestamp,curve,status
 2026-12-31T23:15:00.331492+00:00,3M_EURIBOR,error: 403 Client Error: Forbidden for url: https://cf.com/rates
 2026-12-31T23:15:00.331492+00:00,6M_EURIBOR,error: 403 Client Error: Forbidden for url: https://cf.com/rates
 2026-12-31T23:15:00.331492+00:00,3M_SONIA,error: 403 Client Error: Forbidden for url: https://cf.com/rates
+2027-01-01T23:21:19.795955+00:00,1M_EURIBOR,error: 403 Client Error: Forbidden for url: https://cf.com/rates
+2027-01-01T23:21:19.795955+00:00,3M_EURIBOR,error: 403 Client Error: Forbidden for url: https://cf.com/rates
+2027-01-01T23:21:19.795955+00:00,6M_EURIBOR,error: 403 Client Error: Forbidden for url: https://cf.com/rates
+2027-01-01T23:21:19.795955+00:00,3M_SONIA,error: 403 Client Error: Forbidden for url: https://cf.com/rates
